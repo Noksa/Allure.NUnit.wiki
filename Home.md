@@ -6,7 +6,7 @@ Welcome to the Allure.NUnit wiki!
 * [Configure environment variables](https://github.com/Noksa/Allure.NUnit/wiki/Environment-variables)
 * [Tuning methods](https://github.com/Noksa/Allure.NUnit/wiki/Tuning-methods)
 * [RunStep method](https://github.com/Noksa/Allure.NUnit/wiki/AllureLifecycle.Instance.RunStep-method)
-* [Verify class](https://github.com/Noksa/Allure.NUnit/wiki/AllureLifycycle.Instance.Verify-class)
+* [Verify class](https://github.com/Noksa/Allure.NUnit/wiki/AllureLifecycle.Instance.Verify-class)
 
 ***
 <br/>An example of the `allureConfig.json`can be found [here](https://github.com/Noksa/Allure.NUnit/blob/master/Allure/allureConfig.json).
