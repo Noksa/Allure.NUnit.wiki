@@ -21,8 +21,8 @@ public void TestSetup()
 ```
 
 ```
-[Setup]
-public void TestSetup()
+[OneTimeSetUp]
+public void GlobalFixtureSetup()
 {
     AllureLifecycle.Instance.SetGlobalActionInException(() =>
         {
