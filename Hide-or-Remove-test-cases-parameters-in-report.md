@@ -42,6 +42,6 @@ public void LoginToApp(string login, string password)
     }
 ```
 
-In this case, the password parameter will not be displayed in the report.<br/>
+In this case, the password parameter will not be displayed in the report:<br/><br/>
 ![alt text](https://github.com/Noksa/Allure.NUnit/blob/master/TestsSamples/ScreenshotsReadme/AllureRemoveParamExample.PNG)
 
