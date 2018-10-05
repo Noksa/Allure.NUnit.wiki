@@ -10,7 +10,10 @@ Examples:
 [TestCase("login1", "password1")]
 public void LoginToApp(string login, string password)
     {
-        AllureLifecycle.Instance.RunStep("This is parametrized step", () => { }, login, password);
+        AllureLifecycle.Instance.RunStep("This is parametrized step", () => 
+      {
+          // some code here
+      }, login, password);
     }
 ```
 `Verify`:<br/>
