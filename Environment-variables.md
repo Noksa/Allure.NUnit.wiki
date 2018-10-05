@@ -5,8 +5,7 @@ You can add both constants and system/CI server variables in this way:
 <br/>__Works with public/internal/private static fields, static properties and with constants.__<br/>
 * System or CI server variables in `environment.runtime` block, syntax `System.Environment.NameOfVariable`:<br/><br/>
 ![alt text](https://github.com/Noksa/Allure.NUnit/blob/master/TestsSamples/ScreenshotsReadme/SystemVariablesExample.png)
-
 <br/><br/>
-Example of Environment widget with variables:<br/>
+Example of Environment widget in the report with variables:<br/></br>
 ![alt text](https://github.com/Noksa/Allure.NUnit/blob/master/TestsSamples/ScreenshotsReadme/EnvironmentWidgetExample.PNG)
 
