@@ -8,9 +8,9 @@ Welcome to the Allure with new features wiki!
 * [RunStep method](https://github.com/Noksa/Allure.NUnit/wiki/AllureLifecycle.Instance.RunStep-method)
 * [Verify class](https://github.com/Noksa/Allure.NUnit/wiki/AllureLifecycle.Instance.Verify-class)
 * [Allure config description](https://github.com/Noksa/Allure.NUnit/wiki/AllureConfig-description)
-* [Display test-case parameters](https://github.com/Noksa/Allure.NUnit/wiki/Test-case-parameters)
-* [Display step parameters](https://github.com/Noksa/Allure.NUnit/wiki/Displaying-steps-parameters-in-report)
-* [Hide or Remove test-cases parameters in report](https://github.com/Noksa/Allure.NUnit/wiki/Hide-or-Remove-test-cases-parameters-in-report) 
+* [How to display test-case parameters](https://github.com/Noksa/Allure.NUnit/wiki/Test-case-parameters)
+* [How to display step parameters](https://github.com/Noksa/Allure.NUnit/wiki/Displaying-steps-parameters-in-report)
+* [How to hide or remove test-case parameters in report](https://github.com/Noksa/Allure.NUnit/wiki/Hide-or-Remove-test-cases-parameters-in-report) 
 ***
 <br/>An example of the `allureConfig.json`can be found [here](https://github.com/Noksa/Allure.NUnit/wiki/AllureConfig-description).
 <br/><br/>
