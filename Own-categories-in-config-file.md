@@ -22,10 +22,7 @@ To create custom categories add to [config](https://github.com/Noksa/Allure.NUni
     }
   ]
 ```
-
-A more complete example of categories can be found [here](https://github.com/Noksa/Allure.NUnit/wiki/AllureConfig-description).
-
-
+Where:
 * `categories.name`- (mandatory) category name
 
 * `categories.matchedStatuses` - (optional) list of suitable test statuses. Default ["failed", "broken", "passed", "skipped", "unknown"]
@@ -33,3 +30,5 @@ A more complete example of categories can be found [here](https://github.com/Nok
 * `categories.messageRegex` - (optional) regex pattern to check test error message. Default ".*"
 
 * `categores.traceRegex` - (optional) regex pattern to check stack trace. Default ".*"
+
+A more complete example of categories can be found [here](https://github.com/Noksa/Allure.NUnit/wiki/AllureConfig-description).
