@@ -2,7 +2,7 @@
 
 * `allure.directory` - The directory where the files for building the report will be stored. You can specify using the disk.
 * `allure.allowEmptySuites` - When `true`, and the error occured in the `[OneTimeSetUp]`, then all the non-run tests from test fixture will be displayed in report with an specified error.
-* `allure.enableParameters` - When `true`, then the parameters of the test cases and test fixtures will be displayed in report.
+* `allure.enableParameters` - When `true`, then the parameters of the test-cases and test fixtures will be displayed in report<br/>If you want to hide or delete some parameters, look [here](https://github.com/Noksa/Allure.NUnit/wiki/Hide-or-Remove-test-cases-parameters-in-report).
 * `allure.allowLocalHistoryTrend` - When `true`, then the trend history will be displayed in report. Use this only if you run tests locally, in IDE for example. When tests runs at the CI server, this setting should be `false`.
 * `categories` - Information about categories can be found [here](https://github.com/Noksa/Allure.NUnit/wiki/Own-categories-in-config-file).
 * `environment` - Information about environment can be found [here](https://github.com/Noksa/Allure.NUnit/wiki/Environment-variables).
