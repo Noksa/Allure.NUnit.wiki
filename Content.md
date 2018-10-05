@@ -1,1 +1,0 @@
-* [How to use](https://github.com/Noksa/Allure.NUnit/wiki/How-to-use)
