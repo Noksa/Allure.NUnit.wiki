@@ -7,9 +7,9 @@ Welcome to the Allure.NUnit wiki!
 * [Tuning methods](https://github.com/Noksa/Allure.NUnit/wiki/Tuning-methods)
 * [RunStep method](https://github.com/Noksa/Allure.NUnit/wiki/AllureLifecycle.Instance.RunStep-method)
 * [Verify class](https://github.com/Noksa/Allure.NUnit/wiki/AllureLifecycle.Instance.Verify-class)
-
+* [Allure config description](https://github.com/Noksa/Allure.NUnit/wiki/AllureConfig-description)
 ***
-<br/>An example of the `allureConfig.json`can be found [here](https://github.com/Noksa/Allure.NUnit/blob/master/Allure/allureConfig.json).
+<br/>An example of the `allureConfig.json`can be found [here](https://github.com/Noksa/Allure.NUnit/wiki/AllureConfig-description).
 <br/><br/>
 Information about all new features in Russian can be found in this topic: https://automated-testing.info/t/csharp-allure-classic-nunit-with-improvements/20715
 
