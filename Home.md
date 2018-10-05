@@ -15,5 +15,3 @@ Information about all new features in Russian can be found in this topic: https:
 
 
 For more samples, see the [TestsSamples](https://github.com/Noksa/Allure.NUnit/tree/master/TestsSamples) project.
-
-If you have questions, contact me at telegram `@doomjke`
