@@ -1,0 +1,59 @@
+### AllureConfig description
+
+* `allure.directory` - The directory where the files for building the report will be stored. You can specify using the disk.
+* `allure.allowEmptySuites` - When `true`, and the error occured in the `[OneTimeSetUp]`, then all the non-run tests from test fixture will be displayed in report with an specified error.
+* `allure.enableParameters` - When `true`, then the report will display the parameters of the test-cases and test fixtures.
+Config example:
+
+```
+{
+  "allure": {
+    "directory": "allure-results",
+    "allowEmptySuites": true,
+    "enableParameters": true,
+    "allowLocalHistoryTrend": false
+  },
+
+  "categories": [
+    {
+      "name": "Problems with locators",
+      "traceRegex": ".*NoSuchElementException.*"
+    },
+    {
+      "name": "Problems with DOM",
+      "traceRegex": ".*StaleElementReferenceException.*"
+    },
+    {
+      "name": "Problems with timeout",
+      "messageRegex": ".*Timed out.*",
+      "traceRegex": ".*"
+    },
+    {
+      "name": "Broken tests",
+      "matchedStatuses": ["broken"]
+    },
+    {
+      "name": "Ignored tests",
+      "matchedStatuses": ["skipped"]
+    },
+    {
+      "name": "Defected tests",
+      "matchedStatuses": ["failed"]
+    },
+    {
+      "name": "Passed tests",
+      "matchedStatuses": ["passed"]
+    }
+  ],
+
+  "environment": {
+    "TestVariable": "This is value of test variable. Remove it from allureConfig.json",
+    "runtime": [
+      {
+        "OS": "System.Environment.OS",
+        "AllureVersion": "Allure.Commons.AllureLifecycle.AllureVersion"
+      }
+    ]
+  }
+}
+```
