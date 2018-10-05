@@ -2,8 +2,8 @@ Welcome to the Allure with new features wiki!
 ***
 * [How to use](https://github.com/Noksa/Allure.NUnit/wiki/How-to-use)
 * [Steps in Setup/TearDown/OneTimeSetUp/OneTimeTearDown methods](https://github.com/Noksa/Allure.NUnit/wiki/Steps-in-Setup-TearDown-OneTimeSetUp-OneTimeTearDown)
-* [Configure own categories](https://github.com/Noksa/Allure.NUnit/wiki/Own-categories-in-config-file)
-* [Configure environment variables](https://github.com/Noksa/Allure.NUnit/wiki/Environment-variables)
+* [How to configure own categories](https://github.com/Noksa/Allure.NUnit/wiki/Own-categories-in-config-file)
+* [How to configure environment variables](https://github.com/Noksa/Allure.NUnit/wiki/Environment-variables)
 * [Tuning methods](https://github.com/Noksa/Allure.NUnit/wiki/Tuning-methods)
 * [RunStep method](https://github.com/Noksa/Allure.NUnit/wiki/AllureLifecycle.Instance.RunStep-method)
 * [Verify class](https://github.com/Noksa/Allure.NUnit/wiki/AllureLifecycle.Instance.Verify-class)
