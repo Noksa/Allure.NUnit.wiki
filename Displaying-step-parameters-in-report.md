@@ -23,4 +23,5 @@ public void LoginToApp(string login, string password)
 ```
 <br/>
 Result:<br/>
+
 ![alt text](https://github.com/Noksa/Allure.NUnit/blob/master/TestsSamples/ScreenshotsReadme/StepParamExample.PNG)
