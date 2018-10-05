@@ -4,7 +4,7 @@
 
 You can specify which actions you need to additionally perform if an error occurred in the `RunStep` method or in the checks in the `Verify` class.<br/>
 
-`AllureLifecycle.Instance.SetGlobalActionInException (Action action)` is set once globally for all tests.<br/>
+`AllureLifecycle.Instance.SetGlobalActionInException (Action action)` is set once globally for all tests within test fixture.<br/>
 Be careful, if static fields without threadstatic will be used in this method, there may be unexpected behavior with parallel launches.<br/>In this method, it is recommended to use properties that each time receive a value when referring to them.<br/><br/>
 `AllureLifecycle.Instance.SetCurrentTestActionInException (Action action)` need to be set for each test.<br/>After passing the test, this action will be deleted.
 
