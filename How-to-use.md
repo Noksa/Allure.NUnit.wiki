@@ -4,3 +4,5 @@ Everything else is optional and is not required to enable reporting.
 To create steps use [Verify](https://github.com/Noksa/Allure.NUnit/wiki/AllureLifycycle.instance.Verify-class) or [RunStep](https://github.com/Noksa/Allure.NUnit/wiki/AllureLifecycle.instance.RunStep-method)
 <br/><br/>
 Do not forget to copy `allureConfig.json` into test output folder.
+
+<br/><br/>More info [here](https://github.com/Noksa/Allure.NUnit/wiki)
