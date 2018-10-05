@@ -1,4 +1,4 @@
-Welcome to the Allure.NUnit wiki!
+Welcome to the Allure with new features wiki!
 ***
 * [How to use](https://github.com/Noksa/Allure.NUnit/wiki/How-to-use)
 * [Steps in Setup/TearDown/OneTimeSetUp/OneTimeTearDown methods](https://github.com/Noksa/Allure.NUnit/wiki/Steps-in-Setup-TearDown-OneTimeSetUp-OneTimeTearDown)
