@@ -31,4 +31,6 @@ Where:
 
 * `categores.traceRegex` - (optional) regex pattern to check stack trace. Default ".*"
 
-A more complete example of categories can be found [here](https://github.com/Noksa/Allure.NUnit/wiki/AllureConfig-description).
+A more complete example of categories can be found [here](https://github.com/Noksa/Allure.NUnit/wiki/AllureConfig-description).<br/><br/>
+Example of Categories widget with custom categories:<br/><br/>
+![alt text](https://github.com/Noksa/Allure.NUnit/blob/master/TestsSamples/ScreenshotsReadme/CategoriesExample.PNG)
