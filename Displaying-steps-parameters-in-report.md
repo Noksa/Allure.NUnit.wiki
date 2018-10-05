@@ -1,4 +1,4 @@
-#### Steps parameters in report
+#### Displaying steps parameters in report
 
 You can add parameters to a specific step using the [`RunStep`](https://github.com/Noksa/Allure.NUnit/wiki/AllureLifecycle.Instance.RunStep-method) method and some methods from [`Verify`](https://github.com/Noksa/Allure.NUnit/wiki/AllureLifecycle.Instance.Verify-class) class.
 
