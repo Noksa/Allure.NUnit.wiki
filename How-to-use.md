@@ -1,2 +1,4 @@
 Just inherit your base class or test class from `[AllureReport]`<br/>
 Everything else is optional and is not required to enable reporting.
+
+To create steps use [Verify](https://github.com/Noksa/Allure.NUnit/wiki/AllureLifycycle.instance.Verify-class) or [RunStep](https://github.com/Noksa/Allure.NUnit/wiki/AllureLifecycle.instance.RunStep-method)
