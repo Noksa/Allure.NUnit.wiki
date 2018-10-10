@@ -12,5 +12,6 @@ or<br/>
 `public const string AllureConfigDir = @"C:\SomeFolderWithConfig\";`<br/>
 
 Where value is the path to the folder where [allureConfig.json](https://github.com/Noksa/Allure.NUnit/wiki/AllureConfig-description) is stored.<br/>
-If there is a member with the name `AllureConfigDir`, the config path will be its value.<br/><br/>
+Therefore, if there is a member named `AllureConfigDir`, the config will be searched
+in the catalog he provided.
 Also, you can use any modifier from the presented.
