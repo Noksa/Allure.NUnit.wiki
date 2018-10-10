@@ -12,5 +12,5 @@ or<br/>
 
 Where value is the path to the folder where [allureConfig.json](https://github.com/Noksa/Allure.NUnit/wiki/AllureConfig-description) is stored.<br/>
 Therefore, if there is a member named `AllureConfigDir`, the config will be searched
-in the catalog he provided.<br/><br/>
+in the directory he provided.<br/><br/>
 Also, you can use any modifier from the presented.
