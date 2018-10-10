@@ -11,6 +11,7 @@ Welcome to the Allure with new features wiki!
 * [How to display test-case parameters](https://github.com/Noksa/Allure.NUnit/wiki/Displaying-test-case-parameters-in-report)
 * [How to display step parameters](https://github.com/Noksa/Allure.NUnit/wiki/Displaying-step-parameters-in-report)
 * [How to hide or remove some test-case parameters in report](https://github.com/Noksa/Allure.NUnit/wiki/Hide-or-Remove-test-cases-parameters-in-report) 
+* [Ability to store the configuration file in the specified directory](https://github.com/Noksa/Allure.NUnit/wiki/Ability-to-store-the-configuration-file-in-the-specified-directory)
 ***
 <br/>An example of the `allureConfig.json`can be found [here](https://github.com/Noksa/Allure.NUnit/wiki/AllureConfig-description).
 <br/><br/>
