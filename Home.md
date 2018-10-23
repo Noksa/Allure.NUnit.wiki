@@ -14,8 +14,6 @@ Welcome to the Allure with new features wiki!
 * [Ability to store the configuration file in the specified directory](https://github.com/Noksa/Allure.NUnit/wiki/Ability-to-store-the-configuration-file-in-the-specified-directory)
 ***
 <br/>An example of the `allureConfig.json`can be found [here](https://github.com/Noksa/Allure.NUnit/wiki/AllureConfig-description).
-<br/><br/>
-Information about all new features in Russian can be found in this topic: https://automated-testing.info/t/csharp-allure-classic-nunit-with-improvements/20715
 
 
 For more samples, see the [TestsSamples](https://github.com/Noksa/Allure.NUnit/tree/master/TestsSamples) project.
