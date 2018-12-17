@@ -6,7 +6,7 @@ If for some reason (for example, if you want to use one config for several proje
 To do this, in your tests assembly, add to any class a static field or static property or constant, with the name as shown below:<br/><br/>
 `private static string AllureConfigDir = @"C:\SomeFolderWithConfig\";`<br/>
 or<br/>
-`protected static string AllureConfigDir { get; } = @"C:\SomeFolderWithConfig\";`<br/>
+`protected static string AllureConfigDir => //some code to return path here` (if path of directory with config is dynamic)<br/>
 or<br/>
 `public const string AllureConfigDir = @"C:\SomeFolderWithConfig\";`<br/><br/>
 
