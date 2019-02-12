@@ -2,9 +2,9 @@
 
 _Available from version 2.5.1._
 
-In most cases, when using the issue/link/tms attributes, you always use the same site.
+In most cases, when using the issue/link/tms attributes, you always use the same url.
 
-In order not to write every time in the attribute the entire link to the site, you can create a links templates in [configuration file](https://github.com/Noksa/Allure.NUnit/wiki/AllureConfig-description).
+In order not to write every time in the attribute the entire url, you can create a links templates in [configuration file](https://github.com/Noksa/Allure.NUnit/wiki/AllureConfig-description).
 
 When using link templates, the value inside `{}` in the pattern will be replaced by `url` value from the corresponding attribute.
 
