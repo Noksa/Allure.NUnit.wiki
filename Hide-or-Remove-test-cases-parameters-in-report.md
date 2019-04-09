@@ -16,7 +16,7 @@ public void LoginToApp(string login, string password)
 
 In this case, password parameter will be hidden in the report:<br/><br/>
 ![alt text](https://github.com/Noksa/Allure.NUnit/blob/master/TestsSamples/ScreenshotsReadme/HideParamExample.PNG)<br/><br/>
-You can specify a comma which parameters should be hidden, starting from one.
+You can specify which parameters should be hidden, by using comma.
 
 Example:
 ```
