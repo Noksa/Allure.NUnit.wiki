@@ -3,7 +3,7 @@
 ***
 #### Hide params
 It is not always appropriate to show the value of all parameters in the report (for example, passwords).
-<br/>So you can use the attribute `[AllureHideParam]` relative to the test method, which takes as input the parameter numbers separated by commas, which should be hidden.
+<br/>So you can use the attribute `[AllureHideParams]` relative to the test method, which takes as input the parameter numbers separated by commas, which should be hidden.
 
 Example:
 ```
