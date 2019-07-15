@@ -7,6 +7,7 @@
 * `categories` - Information about categories can be found [here](https://github.com/Noksa/Allure.NUnit/wiki/Own-categories-in-config-file).
 * `allure.links` - Information about links templates can be found [here](https://github.com/Noksa/Allure.NUnit/wiki/Adding-links-templates).
 * `environment` - Information about environment can be found [here](https://github.com/Noksa/Allure.NUnit/wiki/Environment-variables).
+* `specflow` - This block need only if you use SpecFlow3 Allure Adaptor.
 <br/><br/>
 Config example:
 
@@ -64,6 +65,38 @@ Config example:
         "AllureVersion": "Allure.Commons.AllureLifecycle.AllureVersion"
       }
     ]
+  },
+ "specflow": {
+    "stepArguments": {
+      "convertToParameters": "true",
+      "paramNameRegex": "^a.*",
+      "paramValueRegex": "^v.*"
+    },
+    "grouping": {
+      "suites": {
+        "parentSuite": "^(ui|api)",
+        "suite": "^(core|sales|aux)",
+        "subSuite": "^(create|update|delete)"
+      },
+      "behaviors": {
+        "epic": "^epic:?(.+)",
+        "story": "^story:?(.+)"
+      },
+      "packages": {
+        "package": "^package:?(.+)",
+        "testClass": "^class:?(.+)",
+        "testMethod": "^method:?(.+)"
+      }
+    },
+    "labels": {
+      "owner": "^owner:?(.+)",
+      "severity": "^(normal|blocker|critical|minor|trivial)"
+    },
+    "links": {
+      "link": "^link:(.+)",
+      "issue": "^\\d+",
+      "tms": "^tms:(\\d+)"
+    }
   }
 }
 ```
