@@ -95,8 +95,8 @@ Config example:
     },
     "links": {
       "link": "^link:(.+)",
-      "issue": "^\\d+",
-      "tms": "^tms:(\\d+)"
+      "issue": "^issue:(.+)",
+      "tms": "^tms:(.+)"
     }
   }
 }
