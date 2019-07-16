@@ -17,7 +17,7 @@ Also, after adding the file manually, set `Copy to Output Directory` to `Copy if
 
 
 #### About configuration
-If you use [SpecFlow3 Allure Adaptor](https://www.nuget.org/packages/Noksa.NUnit.SpecFlow3/), you need to add a `specflow` block to the config file.
+If you use [SpecFlow3 Allure Adaptor](https://www.nuget.org/packages/Noksa.NUnit.SpecFlow3/), you need to add a `specflow` block to the [config](https://github.com/Noksa/Allure.NUnit/wiki/AllureConfig-description) file.
 
 SpecFlow section example:
 ```
