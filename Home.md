@@ -1,5 +1,6 @@
 Welcome to the Allure with new features wiki!
 ***
+##### Allure NUnit
 * [How to use](https://github.com/Noksa/Allure.NUnit/wiki/How-to-use)
 * [Steps in Setup/TearDown/OneTimeSetUp/OneTimeTearDown methods](https://github.com/Noksa/Allure.NUnit/wiki/Steps-in-Setup-TearDown-OneTimeSetUp-OneTimeTearDown)
 * [How to configure own categories in report](https://github.com/Noksa/Allure.NUnit/wiki/Own-categories-in-config-file)
@@ -14,7 +15,10 @@ Welcome to the Allure with new features wiki!
 * [Ability to store the configuration file in the specified directory](https://github.com/Noksa/Allure.NUnit/wiki/Ability-to-store-the-configuration-file-in-the-specified-directory)
 * [How to add links templates](https://github.com/Noksa/Allure.NUnit/wiki/Adding-links-templates)
 ***
-<br/>An example of the `allureConfig.json`can be found [here](https://github.com/Noksa/Allure.NUnit/wiki/AllureConfig-description).
-
+## An example of the `allureConfig.json`can be found [here](https://github.com/Noksa/Allure.NUnit/wiki/AllureConfig-description).
 
 For more samples, see the [TestsSamples](https://github.com/Noksa/Allure.NUnit/tree/master/TestsSamples) project.
+
+***
+##### SpecFlow3 NUnit Allure Adapter
+* [SpecFlow configuration](https://github.com/Noksa/Allure.NUnit/wiki/SpecFlow-configuration)
