@@ -7,7 +7,7 @@
 * `categories` - Information about categories can be found [here](https://github.com/Noksa/Allure.NUnit/wiki/Own-categories-in-config-file).
 * `allure.links` - Information about links templates can be found [here](https://github.com/Noksa/Allure.NUnit/wiki/Adding-links-templates).
 * `environment` - Information about environment can be found [here](https://github.com/Noksa/Allure.NUnit/wiki/Environment-variables).
-* `specflow` - This block is needed only if you use [SpecFlow3 Allure Adaptor](https://www.nuget.org/packages/Noksa.NUnit.SpecFlow3/). More information about specflow configuration can be found [here](https://github.com/Noksa/Allure.NUnit/wiki/SpecFlow-configuration)
+* `specflow` - This block is needed only if you use [SpecFlow3 Allure Adaptor](https://www.nuget.org/packages/Noksa.NUnit.SpecFlow3/). More information about specflow configuration can be found [here](https://github.com/Noksa/Allure.NUnit/wiki/SpecFlow-configuration).
 <br/><br/>
 Config example:
 
