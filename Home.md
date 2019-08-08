@@ -3,7 +3,7 @@ Welcome to the Allure with new features wiki!
 #### Allure NUnit
 * [How to use](https://github.com/Noksa/Allure.NUnit/wiki/How-to-use)
 * [Steps in Setup/TearDown/OneTimeSetUp/OneTimeTearDown methods](https://github.com/Noksa/Allure.NUnit/wiki/Steps-in-Setup-TearDown-OneTimeSetUp-OneTimeTearDown)
-* [AllureStep attribute - forgot about wrapping methods with RunStep](https://github.com/Noksa/Allure.NUnit/wiki/AllureStep-Attribute)
+* [AllureStep attribute - forget about wrapping methods with RunStep](https://github.com/Noksa/Allure.NUnit/wiki/AllureStep-Attribute)
 * [How to configure own categories in report](https://github.com/Noksa/Allure.NUnit/wiki/Own-categories-in-config-file)
 * [How to configure environment in report](https://github.com/Noksa/Allure.NUnit/wiki/Environment-variables)
 * [Tuning methods](https://github.com/Noksa/Allure.NUnit/wiki/Tuning-methods)
