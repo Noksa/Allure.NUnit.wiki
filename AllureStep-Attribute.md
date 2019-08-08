@@ -1,4 +1,4 @@
-#### [AllureStep] Attribute - forget for wrapping test methods with RunStep
+#### [AllureStep] Attribute - forget about wrapping test methods with RunStep
 
 _Available since 3.0 version_.
 ***
