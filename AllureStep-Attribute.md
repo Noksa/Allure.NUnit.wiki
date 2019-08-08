@@ -5,8 +5,7 @@ _Available since 3.0 version_.
 
 ##### IMPORTANT
 1. At the moment this attribute does not work in assemblies with TargetFramework netstandard or netcoreapp.
-
-Also, steps will be found only in the final project with tests.
+Steps discovering will be performed in all assemblies (exclude some commons assemblies) in the output directory.
 
 2. If you use your own package (for example, core of all tests projects) and in tests projects only references your own package, then you don't directly install the package with the allure in the test project.
 For this reason you need to change the import of the allure package in the your own package after installing as follows:
