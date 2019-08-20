@@ -48,7 +48,7 @@ public class MegaClass
 
 
 ```
-Result will be: `Test Mega 10 4005`
+Step text will be: `Test Mega 10 4005`
 
 Example 2:
 ```
@@ -62,5 +62,8 @@ public LoginPage TryLogin(string login, string password)
 In the report:
 
 ![](https://snag.gy/pKaMW7.jpg)
+
+
+***
 
 All other actions in the step (for example, errors, etc.) remain the same, since you configured it using the [tuning methods](https://github.com/Noksa/Allure.NUnit/wiki/Tuning-methods).
