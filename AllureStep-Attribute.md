@@ -25,9 +25,8 @@ If you want the parameter values of the method to be used in the text of the ste
 
 `&parameter&` - parameter name as in the method.
 
-You can also call a method, property or field on the passed parameter, if parameter has it. 
+You can also call a method, property or field (private/public/static) on the passed parameter, if parameter has it. 
 
-Member also can be a static.
 
 Example 1:
 ```
