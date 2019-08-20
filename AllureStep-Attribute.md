@@ -17,9 +17,8 @@ For this reason you need to change the import of the allure package in the your 
 ```
 So, if you install this package directly in test project, you dont need to do it.
 
-##### HOW TO USE
 ***
-
+##### HOW TO USE
 Just apply the attribute to any method, that should be a report step.
 If you want the parameter values of the method to be used in the text of the step, use the parameter names.
 
@@ -65,6 +64,9 @@ In the report:
 ![](https://snag.gy/pKaMW7.jpg)
 
 
-***
 
+***
+##### Disable discovering steps
+If for any reason you no longer want to discovering steps, you can add an empty file called `StepInject.disable` to the output directory (or add it to project and set property Copy to output directory -> Always).
+***
 All other actions in the step (for example, errors, etc.) remain the same, since you configured it using the [tuning methods](https://github.com/Noksa/Allure.NUnit/wiki/Tuning-methods).
