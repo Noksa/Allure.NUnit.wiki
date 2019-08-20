@@ -25,6 +25,7 @@ If you want the parameter values of the method to be used in the text of the ste
 `&parameter&` - parameter name as in the method.
 
 You can also call a method, property or field on the passed parameter, if parameter has it.
+
 Example 1:
 ```
 [AllureStep("Test &myClass.GetString()& &myClass.Int& &myClass._fieldName&")]
