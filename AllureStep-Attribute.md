@@ -22,10 +22,33 @@ So, if you install this package directly in test project, you dont need to do it
 
 Just apply the attribute to any method, that should be a report step.
 If you want the parameter values of the method to be used in the text of the step, use the parameter names.
-
 `&parameter&` - parameter name as in the method.
 
-Example:
+You can also call a method, property or field on the passed parameter, if parameter has it.
+Example 1:
+```
+[AllureStep("Test &myClass.GetString()& &myClass.Int& &myClass._fieldName&")]
+private void Test(MegaClass myClass)
+{
+    // some code
+}
+
+public class MegaClass
+{
+    public string GetString()
+    {
+        return "Mega";
+    }
+
+    private double _fieldName = 4005;
+    public int Int => 10;
+}
+
+
+```
+Result will be: `Test Mega 10 4005`
+
+Example 2:
 ```
 [AllureStep("Try login to office with bad credentials (&login&, &password&)")]
 public LoginPage TryLogin(string login, string password)
