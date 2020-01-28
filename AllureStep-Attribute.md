@@ -4,7 +4,7 @@ _Available since 3.0 version_.
 ***
 
 ##### IMPORTANT
-1. At the moment this attribute does not work in assemblies with TargetFramework netstandard or netcoreapp.
+1. If projects with targeting .NET Core framework, `[AllureStep]` support added since 3.1.0-beta1 version.
 
 Steps discovering will be performed in all assemblies (exclude some commons assemblies) in the output directory.
 
