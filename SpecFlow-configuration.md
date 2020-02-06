@@ -3,6 +3,16 @@
 ### IMPORTANT
 Do not forget to create the `specflow.json` file in the project if it was not created automatically, and set the `Copy to Output Directory` to `Copy if newer` for this file.
 
+File content:
+```
+{
+  "stepAssemblies": [
+    {
+      "assembly": "Allure.SpecFlowPlugin"
+    }
+  ]
+}
+```
 More info [here](https://github.com/Noksa/Allure.NUnit/issues/36#issuecomment-546926543).
 ***
 
